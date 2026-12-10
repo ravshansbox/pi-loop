@@ -19,9 +19,9 @@ for dependency in pi jq; do
 done
 
 if command -v timeout >/dev/null; then
-  timeout_command=timeout
+  timeout_command='timeout'
 elif command -v gtimeout >/dev/null; then
-  timeout_command=gtimeout
+  timeout_command='gtimeout'
 else
   fail "missing dependency: timeout or gtimeout"
 fi
