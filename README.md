@@ -69,3 +69,7 @@ bash tests/loop_test.sh
 ```
 
 The tests run `loop.sh` against a fake `pi` in `tests/fake-pi`.
+
+## Releases
+
+A push to `main` that passes the release checks creates a release, even for docs or CI changes. Features and breaking changes keep their usual version bumps; other changes get a patch release. Rapid pushes can be combined into one release.
